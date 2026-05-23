@@ -1,0 +1,9 @@
+# .DS_Store
+# */.DS_Store
+# _snap_md5.txt
+# # Ignore cache and metadata files
+# .jekyll-cache
+# .jekyll-metadata
+# _site
+# .*
+# _deprecated

@@ -1,0 +1,18 @@
+source:      .
+destination: ./_site
+includes:    ./_includes
+baseurl: ''
+
+collections:
+  blogs:
+    output: true
+  modules:
+    output: true
+
+exclude:
+  - docker
+  - "*.py"
+  - backend
+  - _deprecated
+  - Makefile
+  - pub.bib
