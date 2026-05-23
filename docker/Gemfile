@@ -1,6 +1,0 @@
-source "https://rubygems.org"
-# source "https://mirrors.ustc.edu.cn/rubygems/"
-gem "jekyll", "~> 4.0"
-
-
-gem "webrick", "~> 1.9"
